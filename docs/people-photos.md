@@ -1,3 +1,29 @@
+# Real stock photos, 2026-11-06 (current)
+
+The owner asked for real photographs instead of generated ones. Every image in `public/img/people/`
+that the site uses is now a real photograph from Pexels. No AI-generated image is used for these slots.
+
+License: Pexels License (https://www.pexels.com/license/). Free for commercial use, attribution not
+required, modification allowed. Each photo page was opened on 2026-11-06 and showed "Free".
+
+Checks: every photo was looked at by eye and with a local vision model plus a face detector at the
+slot's aspect ratio: real photo (not illustration), any woman shown wears a hijab covering all her
+hair, faces not cut by the crop, no logo or watermark. Where no fitting photo with a hijab-compliant
+woman was found (nurse, cleaner), a hands-only real photo was used instead.
+
+| Files | Where | Shows | Photo page | Author | License |
+| --- | --- | --- | --- | --- | --- |
+| delivery-480/960.webp | Home hero | Man delivering eggs on a motorcycle | https://www.pexels.com/photo/street-scene-with-egg-delivery-on-motorcycle-33429258/ | Onground | Pexels License |
+| teacher-360/720.webp | Home, teachers tile | Teacher in hijab with small pupils | https://www.pexels.com/photo/teacher-in-hijab-and-pupils-14536291/ | irwan zahuri | Pexels License |
+| nurse-360/720.webp | Home, doctors and nursing tile | Hands measuring blood pressure | https://www.pexels.com/photo/a-healthcare-worker-measuring-a-patient-s-blood-pressure-using-a-sphygmomanometer-7659573/ | Thirdman | Pexels License |
+| babysitter-360/720.webp | Home, babysitters tile | Woman in hijab reading to a girl on a blanket | https://www.pexels.com/photo/woman-with-child-reading-book-on-blanket-20510956/ | casper somia | Pexels License |
+| cleaner-360/720.webp | Home, cleaners tile | Gloved hand wiping a kitchen counter | https://www.pexels.com/photo/a-person-cleaning-a-kitchen-counter-5591908/ | RDNE Stock project | Pexels License |
+| village-market-640/1200.webp | About page header | Woman in hijab choosing herbs at a market stall | https://www.pexels.com/photo/woman-is-choosing-herb-at-market-stall-20315645/ | Zeynep Sude Emek | Pexels License |
+| shop-owner-480/960.webp | About page, advertise section | Shop owner behind his counter | https://www.pexels.com/photo/smiling-man-standing-behind-the-counter-in-his-shop-16647753/ | khaled damlakhi | Pexels License |
+| volunteers-photo-480/960.webp | Donate page header | Volunteers (woman in hijab) preparing donation boxes | https://www.pexels.com/photo/volunteers-preparing-donations-6995212/ | Julia M Cameron | Pexels License |
+
+Everything below is the history of earlier, now replaced versions.
+
 # People category photo update, 2026-11-06
 
 The teacher, nurse, babysitter and cleaner WebP images (360/720 widths) are newly generated generic photoreal scenes, approved by the owner for the people-category cards. They are not photographs of actual providers and not stock photos. No third-party asset was used or purchased. Sources: qaryati-photo-teacher.png, qaryati-photo-nurse.png, qaryati-photo-babysitter.png, qaryati-photo-cleaner.png, generated for this project. They show anonymous adult hands/work objects, no children or recognizable faces. Inspected both sources and rendered mobile cards. WebP quality78.
