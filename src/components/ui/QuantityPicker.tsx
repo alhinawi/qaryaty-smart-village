@@ -197,7 +197,7 @@ export function QuantityPicker(props: QuantityProps & { defaultOpen?: boolean })
 export function QuantitySheet({ isOpen, onClose, emoji, ...props }: QuantityProps & { isOpen: boolean; onClose: () => void; emoji?: string }) {
   const { name, quantity, unit, onChange } = props;
   return (
-    <Modal isOpen={isOpen} onClose={onClose} title={unit ? `كام ${unit} ${name}؟` : `كام ${name}؟`} emoji={emoji} maxWidth="440px">
+    <Modal isOpen={isOpen} onClose={onClose} title={`كام ${name}؟`} emoji={emoji} maxWidth="440px">
       <div dir="rtl" className="flex flex-col gap-3 pb-2" data-testid="quantity-sheet">
         <div className="flex items-center justify-between gap-2">
           <span className="text-[13px] text-gray-600">في السلة</span>

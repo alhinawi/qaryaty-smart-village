@@ -1,6 +1,7 @@
 // ─── Services that are really shops (عيش، خضار، ألبان، جزارة): they open the
 // village's shops of that kind, so the customer picks products, never the whole service.
 import type { CartItem, Service, Shop, ShopKind } from '@/types';
+import { isDemoMode } from '@/config/demoMode';
 import { isShopOpenNow } from './shopOpenNow';
 
 /** Service id → the kinds of shop that sell what it is about. */
@@ -25,8 +26,10 @@ export function shopsForService(service: Pick<Service, 'id'>, shops: Shop[]): Sh
   const kinds = shopKindsForService(service);
   if (!kinds) return [];
   const rank = (shop: Shop) => kinds.indexOf(shop.kind as ShopKind);
+  // demo shops only show in demo mode, the same rule the offers repo applies
+  const demoMode = isDemoMode();
   return shops
-    .filter((shop) => !shop.demo && rank(shop) >= 0)
+    .filter((shop) => (demoMode || !shop.demo) && rank(shop) >= 0)
     .sort((a, b) => Number(isShopOpenNow(b)) - Number(isShopOpenNow(a)) || rank(a) - rank(b));
 }
 
