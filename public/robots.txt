@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://qaryaty.vercel.app/sitemap.xml
+Sitemap: https://qaryaty.pages.dev/sitemap.xml
