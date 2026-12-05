@@ -43,7 +43,7 @@ begin
  or p_price is null or p_price::text in ('NaN','Infinity','-Infinity') or p_price<=0 or p_price>100000 or p_price<>round(p_price,2) then
  raise exception 'invalid announcement' using errcode='22023';end if;
  if not exists(select 1 from daily_merchant_prices where shop_id=p_shop and item=btrim(p_item) and unit=btrim(p_unit))
- and (select count(*) from daily_merchant_prices where shop_id=p_shop)>=40 then
+ and (select count(*) from daily_merchant_prices where shop_id=p_shop and available)>=40 then
  raise exception 'shop announcement limit reached' using errcode='22023';end if;
  insert into daily_merchant_prices(shop_id,item,unit,price,updated_at) values(p_shop,btrim(p_item),btrim(p_unit),p_price,now())
  on conflict(shop_id,item,unit) do update set price=excluded.price,updated_at=now(),available=true;
